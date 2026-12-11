@@ -1,6 +1,6 @@
 cask "graze" do
-  version "0.1.4,6"
-  sha256 "10a82eb6a6985d888ee989c941808b72121b373e38707cc37285acbc3832c237"
+  version "0.1.5,7"
+  sha256 "ccd77d820d43008fee44c5ec8295df6db71526cb4003f603b9a9e955a967f464"
 
   url "https://downloads.graze.sh/mac/Graze-#{version.csv.first}-#{version.csv.second}.dmg"
   name "Graze"
